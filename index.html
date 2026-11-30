@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff2ca">
+  <meta name="description" content="Strawberry Bailey meets Blueberry Bailey in a toasted biscuit game of tic-tac-toe.">
+  <title>Bailey’s Biscuit Club</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="box">
+    <header class="masthead">
+      <img src="art/strong-bailey-logo.webp" width="440" height="252" alt="Strong Bailey">
+      <p lang="zh-Hant">熊仔餅乾 Fan Club </p>
+    </header>
+    <div class="layout">
+      <section class="intro" aria-labelledby="title">
+        <p class="game-name">BISCUIT TIC-TAC-TOE</p>
+        <h1 id="title">Bailey’s<br> Biscuit Club</h1>
+        <p class="instructions">Pick a spot on the tray to unwrap a biscuit. Get three in a row to win.</p>
+        <div class="modes" role="group" aria-label="Game mode">
+          <button type="button" id="solo" aria-pressed="true">Solo</button>
+          <button type="button" id="duo" aria-pressed="false">Two players</button>
+        </div>
+        <section class="scoreboard" aria-label="Score">
+          <div class="score strawberry"><span class="packet" id="strawberry-packet" aria-hidden="true"><img src="art/strawberry-packet.webp" alt=""><img class="packet-logo" src="art/strong-bailey-logo.webp" alt=""></span><span id="strawberry-label">Strawberry</span><strong id="strawberry-score">0</strong></div>
+          <div class="score blueberry"><span class="packet" id="blueberry-packet" aria-hidden="true"><img src="art/blueberry-packet.webp" alt=""><img class="packet-logo" src="art/strong-bailey-logo.webp" alt=""></span><span id="blueberry-label">Blueberry</span><strong id="blueberry-score">0</strong></div>
+          <div class="score draws"><span>Draws</span><strong id="draw-score">0</strong></div>
+        </section>
+        <div id="flavors" class="flavors" role="group" aria-label="Your flavor">
+          <span>Play as</span>
+          <button type="button" id="pick-strawberry" aria-pressed="true">Strawberry</button>
+          <button type="button" id="pick-blueberry" aria-pressed="false">Blueberry</button>
+        </div>
+      </section>
+      <section class="game" aria-label="Biscuit tray">
+        <div class="tray">
+          <p id="status" role="status" aria-live="polite"></p>
+          <div id="board" class="board" role="group" aria-label="Tic-tac-toe board"></div>
+          <div class="actions">
+            <button type="button" id="next">New round</button>
+            <button type="button" id="clear">Reset scores</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
