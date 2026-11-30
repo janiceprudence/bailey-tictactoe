@@ -161,8 +161,8 @@ h1 { margin: 0; font: italic 700 clamp(2.8rem, 6.7vw, 5.55rem)/.88 Georgia, seri
 .actions button { background: #fff5d9; border: 1px solid #886031; border-radius: 99px; padding: 7px 12px; font-weight: 800; font-size: .86rem; }
 .actions button:first-child { background: var(--green); border-color: var(--green); color: #fff8dd; }
 [hidden] { display: none !important; }
-@media (max-width: 710px) {
-  .layout { grid-template-columns: 1fr; gap: 15px; padding: 16px; }
+@media (max-width: 740px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 15px; padding: clamp(10px, 4vw, 16px); }
   .intro { text-align: center; }
   h1 { font-size: clamp(2.7rem, 10vw, 4.3rem); line-height: .95; }
   h1 br { display: none; }
@@ -170,6 +170,8 @@ h1 { margin: 0; font: italic 700 clamp(2.8rem, 6.7vw, 5.55rem)/.88 Georgia, seri
   .scoreboard { max-width: 370px; margin: 10px auto 0; }
   .score .packet { width: 43px; height: 52px; }
   .flavors { justify-content: center; margin-top: 8px; }
+  .modes, .actions { flex-wrap: wrap; justify-content: center; }
+  .modes button, .flavors button, .actions button { min-height: 44px; }
   .game { width: min(100%, 480px); margin-inline: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .cell img { transition: none; } }
